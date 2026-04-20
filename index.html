@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rolling C Chin Chin</title>
+    <meta
+      name="description"
+      content="Rolling C Chin Chin offers crisp, flavorful chin chin made with care."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" data-route="home" aria-label="Rolling C Chin Chin home">
+          <span class="brand-mark">
+            <img src="./logo.png" alt="Rolling C Chin Chin logo" />
+          </span>
+          <span class="brand-text">
+            <strong>Rolling C Chin Chin</strong>
+            <small>RC Chin Chin</small>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="#home" data-route="home">Home</a>
+          <a href="#about" data-route="about">About</a>
+          <a href="#products" data-route="products">Products</a>
+          <a href="#gallery" data-route="gallery">Gallery</a>
+          <a href="#buy" data-route="buy">Buy</a>
+          <a href="#checkout" data-route="checkout" class="cart-link">
+            Checkout
+            <span class="cart-badge" data-cart-count>0</span>
+          </a>
+          <a href="#contact" data-route="contact">Contact</a>
+        </nav>
+      </header>
+
+      <main id="app" class="app-shell" aria-live="polite"></main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
